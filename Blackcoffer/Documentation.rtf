@@ -1,0 +1,49 @@
+
+Blackcoffer Text Analysis Documentation
+Overview
+This project extracts web content from a list of URLs and performs textual analysis to compute various metrics, including positive and negative sentiment scores, polarity and subjectivity scores, average sentence length, the percentage of complex words, and the FOG index.
+
+How to Run the Script
+
+Set Up the Environment
+Make sure you have Python 3.x installed on your machine.
+Install the necessary packages by running:
+pip install pandas beautifulsoup4 nltk textblob openpyxl
+
+Download NLTK Resources
+Before running the script, ensure you download the necessary NLTK resources by running:
+
+python
+Copy code
+import nltk
+nltk.download('punkt')
+nltk.download('stopwords')
+
+Prepare Input File
+Create an Excel file named Input.xlsx with two columns: URL_ID and URL, where each URL corresponds to the content you want to extract.
+
+Run the Script
+Execute the script using the command line:
+python text_analysis.py
+
+Check Output Files
+The script will generate two Excel files:
+
+I_Output.xlsx containing the extracted content.
+Output Data Structure.xlsx with the textual analysis results.
+
+Dependencies
+-Python 3.x
+-pandas
+-beautifulsoup4
+-nltk
+-textblob
+-openpyxl
+
+Approach
+
+In this project, the problem was systematically divided into parts during the web scraping phase. Initially, I tested the extraction process on a single document to ensure the methodology was sound. I used Selenium for web scraping, but due to its slower performance, I switched to the more efficient static urllib library.
+
+As I worked on extracting content related to sections such as "Project Objective," "Problem Statement," and "Project Description," I encountered various challenges, particularly with the formatting and structure of the web pages. However, after refining the approach, I was able to extract the necessary content effectively.
+
+For the sentiment analysis, I utilized the TextBlob library. This task was comparatively easier, as TextBlob provides built-in methods to analyze sentiment and compute metrics like polarity and subjectivity. Overall, the structured approach to both web scraping and textual analysis ensured a smooth development process.

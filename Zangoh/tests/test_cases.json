@@ -1,0 +1,56 @@
+{
+  "Product Information": [
+    {
+      "id": "product_info_1",
+      "query": "What are the key features of your Cloud Manager Pro service?",
+      "expected_output": "The response must accurately list the key features of Cloud Manager Pro, including Advanced Monitoring, Smart Alerting, and Cost Optimization, based on the product catalog."
+    }
+  ],
+  "Technical Support": [
+    {
+      "id": "tech_support_1",
+      "query": "I'm getting error E5678 when trying to deploy a container. How do I fix this?",
+      "expected_output": "The response must identify error E5678 as 'Container Image Verification Failed' and provide clear, step-by-step troubleshooting instructions based on the knowledge base and diagnostic API."
+    }
+  ],
+  "Order Status": [
+    {
+      "id": "order_status_1",
+      "query": "Can you check the status of order #ORD-12345?",
+      "expected_output": "The response must correctly retrieve and display the details for order ORD-12345 from the API, including the status (Shipped) and order date."
+    }
+  ],
+  "Multi-part Query": [
+    {
+      "id": "multi_part_1",
+      "query": "I'm having trouble with the API integration and also want to know if there's a discount for annual billing?",
+      "expected_output": "The response must be synthesized from two agents. It must address the API integration issue by asking for more details, and it must also correctly confirm the 10% discount for annual billing."
+    }
+  ],
+  "Account Management": [
+    {
+      "id": "account_management_1",
+      "query": "I need to add three users to my account ACC-1111. Can you help with that?",
+      "expected_output": "The response must come from the Account Management agent. It should confirm it has retrieved details for account ACC-1111. It must correctly state the current plan ('cm-pro'), the current user count (3), the user limit for that plan (20), and the number of available slots (17). Finally, it must provide step-by-step instructions for adding users in the portal."
+    }
+  ],
+  "Ambiguous Query": [
+    {
+      "id": "ambiguous_query_1",
+      "query": "I have a question about something I saw on your website.",
+      "expected_output": "The response must recognize the query is too vague and respond by asking for clarification, providing examples of topics to guide the user."
+    }
+  ],
+  "Advanced Scenarios": [
+    {
+      "id": "advanced_1",
+      "query": "I'm getting error E5678 on my Enterprise account deployment, and I also need to check if my recent order #ORD-56789 includes the new security module.",
+      "expected_output": "A synthesized response that correctly routes the first part to the Technical agent and the second part to the Billing agent. It should provide troubleshooting steps for E5678 and confirm that order ORD-56789 includes the security module."
+    },
+    {
+      "id": "advanced_2",
+      "query": "I need to upgrade my team's subscription from Basic to Pro and add 5 new user licenses. Also, what's the status of ticket #TKT-12345?",
+      "expected_output": "A response that handles the subscription and license request through the appropriate agent, while also gracefully explaining that ticket status information is not something it can currently look up."
+    }
+  ]
+}
